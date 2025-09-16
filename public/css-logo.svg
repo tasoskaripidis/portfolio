@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80" role="img" aria-label="CSS logo">
+  <rect x="0" y="0" width="240" height="80" fill="none"/>
+  <rect x="4" y="8" rx="12" ry="12" width="232" height="64" fill="#1572B6"/>
+  <text x="120" y="52" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="700"
+        font-size="36" text-anchor="middle" fill="#fff" letter-spacing="1">CSS</text>
+</svg>

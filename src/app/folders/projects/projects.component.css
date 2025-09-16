@@ -1,0 +1,169 @@
+.projects {
+  height: auto;
+  background-color: rgb(11, 11, 23);
+}
+
+h2 {
+  text-align: center;
+  color: white;
+  text-transform: capitalize;
+  padding: 2rem;
+}
+
+main ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 3rem;
+}
+
+main {
+  position: relative;
+}
+
+main li {
+  /* position: relative; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(241, 241, 241);
+  width: 300px;
+  height: 140px;
+}
+main h4 {
+  color: white;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+
+main p {
+  color: rgb(211, 159, 15);
+  text-transform: capitalize;
+}
+
+.about-project {
+  display: flex;
+  flex-direction: column;
+}
+
+.hoverImg {
+  position: absolute;
+  z-index: 1000;
+  height: auto;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.modal {
+  position: absolute;
+  z-index: 2000;
+  height: 500px;
+  background-color: rgb(11, 11, 23);
+  width: auto;
+  display: none;
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.95) 0px 5px 15px;
+}
+
+.links span {
+  margin: 2rem;
+  border: 1px solid white;
+  padding: 1rem;
+}
+
+.links a {
+  color: white;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.modal p {
+  color: lightgray;
+  font-size: 0.8rem;
+}
+
+.modal strong {
+  color: lightgray;
+}
+
+.modal img {
+  width: 350px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.modal-about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  row-gap: 2rem;
+}
+
+.showModal {
+  display: block;
+}
+
+.showhoverImg {
+  visibility: visible;
+}
+
+.hoverImg p {
+  color: white;
+  font-size: 0.6rem;
+  width: auto;
+  text-align: center;
+}
+
+.hoverImg img {
+  border-radius: 10px;
+  height: auto;
+  width: auto;
+  width: 180px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+button {
+  color: white;
+  font-size: 1.2rem;
+}
+
+@media screen and (min-width: 860px) {
+  h2 {
+    font-size: 2rem;
+  }
+  main li {
+    width: 600px;
+  }
+
+  main h4 {
+    font-size: 1.7rem;
+  }
+
+  main p {
+    font-size: 1.4rem;
+  }
+  .hoverImg img {
+    border-radius: 10px;
+    height: 100px;
+    width: 220px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  main li {
+    width: 800px;
+  }
+
+  main h4 {
+    font-size: 1.7rem;
+  }
+
+  main p {
+    font-size: 1.4rem;
+  }
+}

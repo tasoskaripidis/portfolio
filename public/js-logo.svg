@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80" role="img" aria-label="JavaScript logo">
+  <rect x="0" y="0" width="240" height="80" fill="none"/>
+  <rect x="4" y="8" rx="12" ry="12" width="232" height="64" fill="#F7DF1E"/>
+  <text x="120" y="52" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="800"
+        font-size="34" text-anchor="middle" fill="#000" letter-spacing="1">JavaScript</text>
+</svg>

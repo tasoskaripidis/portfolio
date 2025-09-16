@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80" role="img" aria-label="Angular logo">
+  <rect x="0" y="0" width="240" height="80" fill="none"/>
+  <path d="M120 6 L210 34 L182 66 L120 74 L58 66 L30 34 Z" fill="#DD0031"/>
+  <text x="120" y="53" font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="800"
+        font-size="34" text-anchor="middle" fill="#fff" letter-spacing="1">A</text>
+  <text x="120" y="72" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="10" text-anchor="middle" fill="#fff">Angular</text>
+</svg>

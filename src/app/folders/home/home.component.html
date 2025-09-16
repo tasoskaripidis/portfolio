@@ -1,0 +1,44 @@
+<div class="home">
+  <header>
+    <div>
+      <h2>tasos</h2>
+    </div>
+    <div class="btns" (click)="btnsList()">
+      @if(showList){
+      <button><i class="fa-solid fa-bars"></i></button>
+      } @if(!showList){
+      <button><i class="fa-solid fa-xmark"></i></button>
+      }
+    </div>
+    <!-- big screen -->
+    <div class="list2">
+      <ul class="listLinks2">
+        <li><a href="#about">about</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </div>
+  </header>
+  @if(!showList){
+  <div class="list">
+    <ul class="listLinks">
+      <li><a href="#about">about</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+  }
+  <section>
+    <div class="image">
+      <img class="profilePicture" src="/me.png" alt="profile-picture" />
+    </div>
+    <div>
+      <p class="par">
+        Hi, i am Tasos, <strong>{{ currentWord }}</strong> developer!
+      </p>
+    </div>
+  </section>
+</div>
+<app-about id="about"></app-about>
+<app-projects id="projects"></app-projects>
+<app-contact id="contact"></app-contact>

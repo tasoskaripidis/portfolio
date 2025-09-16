@@ -1,0 +1,44 @@
+<div class="projects">
+  <div>
+    <h2>selected projects</h2>
+  </div>
+  <main>
+    <ul>
+      <li *ngFor="let project of projects; let i = index">
+        <div
+          (mouseenter)="showDetails(i)"
+          (mouseleave)="hide()"
+          class="about-project"
+        >
+          <h4>{{ project.title }}</h4>
+          <p>{{ project.tech }}</p>
+        </div>
+        <div>
+          <button (click)="showProject(i)">
+            read more <span><i class="fa-solid fa-arrow-right"></i></span>
+          </button>
+        </div>
+
+        <div class="hoverImg" [class.showhoverImg]="hoveredIndex === i">
+          <img [src]="project.img" alt="{{ project.title }}" />
+        </div>
+
+        <!-- modal -->
+        <div class="modal" [class.showModal]="showmodal === i">
+          <button (click)="closeModal()">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <div class="modal-about">
+            <img [src]="project.img" alt="{{ project.title }}" />
+            <p>{{ project.description }}</p>
+            <div class="links">
+              <span><a [href]="project.live">Live</a></span>
+              <span><a [href]="project.github">Github </a></span>
+            </div>
+            <strong>{{ project.log }}</strong>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </main>
+</div>

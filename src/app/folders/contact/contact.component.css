@@ -1,0 +1,30 @@
+.contact {
+  height: auto;
+  background-color: rgb(11, 11, 23);
+  padding: 3rem;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+
+.contact h3 {
+  color: white;
+  text-transform: capitalize;
+  font-size: 1.7rem;
+}
+
+.contact li {
+  color: lightgray;
+}
+
+span {
+  margin: 1rem;
+}
+
+@media screen and (min-width: 890px) {
+  ul {
+    display: flex;
+    gap: 3rem;
+  }
+}

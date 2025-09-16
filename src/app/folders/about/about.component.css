@@ -1,0 +1,202 @@
+.about {
+  background-color: rgb(11, 11, 23);
+  height: auto;
+}
+
+h1 {
+  text-align: center;
+  color: lightgray;
+  text-transform: capitalize;
+  padding: 2rem;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  justify-content: center;
+  row-gap: 1rem;
+  place-items: center;
+}
+
+.aboutMe {
+  padding: 1rem;
+  position: relative;
+  height: 300px;
+  width: 380px;
+  background-color: rgb(26, 26, 39);
+  border-radius: 10px;
+}
+
+.aboutMe img {
+  width: 400px;
+  margin-top: 2rem;
+}
+
+.childAbout {
+  position: absolute;
+  top: 4rem;
+  width: 200px;
+  color: white;
+}
+.childAbout p {
+  color: lightgray;
+}
+
+.aboutTech {
+  background-color: rgb(26, 26, 39);
+  padding: 1rem;
+  height: 300px;
+  width: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+}
+
+.aboutTech h3 {
+  color: white;
+  text-transform: uppercase;
+}
+
+.aboutTech p {
+  width: 200px;
+  color: lightgray;
+  letter-spacing: 1px;
+}
+
+.tech-cycle {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 70px;
+}
+
+.aboutTech li {
+  animation: cycle 5s linear infinite;
+  padding: 2rem;
+  color: red;
+}
+
+.time-zone {
+  padding: 1rem;
+  position: relative;
+  height: 300px;
+  width: 380px;
+  background-color: rgb(31, 31, 31);
+  border-radius: 10px;
+}
+
+.time-zone img {
+  height: 200px;
+  animation: rotate 8s linear infinite;
+}
+.time-zone h3 {
+  color: white;
+  text-transform: uppercase;
+}
+
+.time-zone p {
+  color: lightgray;
+}
+
+.linkedin {
+  padding: 1rem;
+  height: 300px;
+  width: 380px;
+  background-color: rgb(49, 17, 81);
+  border-radius: 10px;
+  color: white;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.linkedin h3 {
+  color: white;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.btn {
+  background: black;
+  border-radius: 20px;
+  padding: 1rem;
+  width: auto;
+  cursor: pointer;
+}
+
+@keyframes cycle {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-380%);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@media screen and (min-width: 890px) {
+  main {
+    grid-template-columns: 200px 200px;
+    column-gap: 15rem;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  main {
+    width: 800px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    grid-template-areas:
+      "box1 box1 box2"
+      "box3 box4 box2";
+  }
+
+  .aboutMe {
+    width: 600px;
+  }
+
+  .aboutMe img {
+    width: 550px;
+    height: 200px;
+  }
+
+  .aboutTech {
+    height: 620px;
+  }
+  .time-zone {
+    width: 300px;
+    height: 300px;
+  }
+  .linkedin {
+    width: 300px;
+    height: 300px;
+  }
+
+  .aboutMe {
+    grid-area: box1;
+  }
+  .aboutTech {
+    grid-area: box2;
+  }
+  .time-zone {
+    grid-area: box3;
+  }
+  .linkedin {
+    grid-area: box4;
+  }
+}
