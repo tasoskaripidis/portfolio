@@ -58,7 +58,7 @@ main p {
   position: absolute;
   z-index: 2000;
   height: 500px;
-  background-color: rgb(11, 11, 23);
+  background-color: rgb(31, 31, 56);
   width: auto;
   display: none;
   top: 1rem;
