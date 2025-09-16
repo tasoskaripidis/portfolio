@@ -1,5 +1,5 @@
 .contact {
-  height: 300px;
+  height: auto;
   background-color: rgb(11, 11, 23);
   padding: 3rem;
   display: flex;
@@ -17,7 +17,6 @@
 .contact li {
   color: lightgray;
   width: auto;
-  padding: 1rem;
 }
 
 .contact ul {
